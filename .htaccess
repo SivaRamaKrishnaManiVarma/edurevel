@@ -4,8 +4,22 @@
 # browser caching, security headers, compression & custom 404 handling.
 # ==============================================================================
 
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddCharset utf-8 .md
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
+
+  # 0. Agent Content Negotiation: Serve Markdown when Accept includes text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ index.md [L]
+
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_FILENAME}.md -f
+  RewriteRule ^(.*)$ $1.md [L]
 
   # 1. Normalize: Redirect /index or /index.html directly to folder root /
   RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+(.*?)/index(?:\.html)?[\s?] [NC]
@@ -47,6 +61,16 @@
   <FilesMatch "^(robots\.txt|llms\.txt|sitemap\.xml|server-card\.json)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
+  <FilesMatch "\.md$">
+    Header set Content-Type "text/markdown; charset=utf-8"
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+  <FilesMatch "^(index\.html|index\.md)$">
+    Header always set Link "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", </index.md>; rel=\"alternate\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\", </.well-known/mcp/server-card.json>; rel=\"service-desc\"; type=\"application/json\""
+  </FilesMatch>
+  <FilesMatch "\.(html|md)$">
+    Header always append Vary "Accept"
+  </FilesMatch>
   <Files "llms.txt">
     Header set Content-Type "text/plain; charset=utf-8"
   </Files>
@@ -62,6 +86,7 @@
 
   # HTML documents & agent discovery files: brief cache to allow fast content deployment
   ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType text/markdown "access plus 1 hour"
   ExpiresByType text/plain "access plus 1 hour"
 
   # Stylesheets & Scripts: 1 year (cache-busted with query param ?v=...)
@@ -87,5 +112,5 @@
 
 # Gzip / Deflate Compression
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css application/javascript application/json image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/plain text/markdown text/xml text/css application/javascript application/json image/svg+xml
 </IfModule>

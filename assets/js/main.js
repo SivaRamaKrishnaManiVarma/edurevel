@@ -7,6 +7,7 @@ const EDUREVEL_WHATSAPP_NUMBER = '917730912808';
 
 const EDUREVEL_PAGE_ROUTES = {
   home: './',
+  about: 'about',
   'ai-fullstack-internship': 'ai-fullstack-internship',
   'other-learning-options': 'other-learning-options',
   'for-colleges': 'for-colleges',

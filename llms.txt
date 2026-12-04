@@ -6,11 +6,12 @@ All EduRevel programmes follow an open-access principle: learners from any acade
 
 ## Key Pages
 
-- [Home](https://edurevel.com/): Overview of EduRevel's simulated corporate software-team internship model, 5 pillars of team engineering, alternative college tracks, and institutional offerings.
-- [AI Full-Stack Engineering Internship](https://edurevel.com/ai-fullstack-internship): Flagship 5-month full-time offline internship conducted at company premises, combining Full-Stack Web Engineering, Generative AI, Prompt Engineering, Practical AI Integration, and a simulated software-team workflow.
-- [Other Learning Options](https://edurevel.com/other-learning-options): Two 4-month tracks tailor-made for college students - Evening Live Track (6:00 PM to 8:00 PM) and Completely Online Flexible Track - across 6 course domains.
-- [For Colleges & Institutions](https://edurevel.com/for-colleges): Institutional collaboration frameworks including Systems of Courses (SoCs), Faculty Development Programmes (FDPs), and College Technical Training across 6 domains (GenAI with Python, AI & Machine Learning, LLM Engineering, Python Full Stack, MERN Stack, and Flutter Development).
-- [Contact & Programme Enquiry](https://edurevel.com/contact): Direct WhatsApp enquiry routes (+91 77309 12808) and interactive programme enquiry form.
+- [Home](https://edurevel.com/index.md): Overview of EduRevel's simulated corporate software-team internship model, 5 pillars of team engineering, alternative college tracks, and institutional offerings.
+- [About EduRevel](https://edurevel.com/about.md): Background on EduRevel, MindRevel Innovations Pvt. Ltd., and the open-access software-team learning model.
+- [AI Full-Stack Engineering Internship](https://edurevel.com/ai-fullstack-internship.md): Flagship 5-month full-time offline internship conducted at company premises, combining Full-Stack Web Engineering, Generative AI, Prompt Engineering, Practical AI Integration, and a simulated software-team workflow.
+- [Other Learning Options](https://edurevel.com/other-learning-options.md): Two 4-month tracks tailor-made for college students - Evening Live Track (6:00 PM to 8:00 PM) and Completely Online Flexible Track - across 6 course domains.
+- [For Colleges & Institutions](https://edurevel.com/for-colleges.md): Institutional collaboration frameworks including Systems of Courses (SoCs), Faculty Development Programmes (FDPs), and College Technical Training across 6 domains (GenAI with Python, AI & Machine Learning, LLM Engineering, Python Full Stack, MERN Stack, and Flutter Development).
+- [Contact & Programme Enquiry](https://edurevel.com/contact.md): Direct WhatsApp enquiry routes (+91 77309 12808) and interactive programme enquiry form.
 
 ## Course Domains (Alternative Tracks & Institutional Training)
 
