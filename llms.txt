@@ -1,0 +1,29 @@
+# EduRevel
+
+> EduRevel is a technology education initiative associated with MindRevel Innovations Pvt. Ltd., offering a flagship 5-month full-time offline AI Full-Stack Engineering Internship at company premises, 4-month evening and online tracks for college students, and institutional training for colleges.
+
+All EduRevel programmes follow an open-access principle: learners from any academic degree, stream, or background can join without a B.Tech or prior programming prerequisite. Verified admissions and institutional enquiries are handled via WhatsApp at +91 77309 12808 or through the website enquiry form.
+
+## Key Pages
+
+- [Home](https://edurevel.com/): Overview of EduRevel's simulated corporate software-team internship model, 5 pillars of team engineering, alternative college tracks, and institutional offerings.
+- [AI Full-Stack Engineering Internship](https://edurevel.com/ai-fullstack-internship): Flagship 5-month full-time offline internship conducted at company premises, combining Full-Stack Web Engineering, Generative AI, Prompt Engineering, Practical AI Integration, and a simulated software-team workflow.
+- [Other Learning Options](https://edurevel.com/other-learning-options): Two 4-month tracks tailor-made for college students - Evening Live Track (6:00 PM to 8:00 PM) and Completely Online Flexible Track - across 6 course domains.
+- [For Colleges & Institutions](https://edurevel.com/for-colleges): Institutional collaboration frameworks including Systems of Courses (SoCs), Faculty Development Programmes (FDPs), and College Technical Training across 6 domains (GenAI with Python, AI & Machine Learning, LLM Engineering, Python Full Stack, MERN Stack, and Flutter Development).
+- [Contact & Programme Enquiry](https://edurevel.com/contact): Direct WhatsApp enquiry routes (+91 77309 12808) and interactive programme enquiry form.
+
+## Course Domains (Alternative Tracks & Institutional Training)
+
+- GenAI with Python: Python for AI, prompt engineering, AI tools and APIs, building real GenAI applications.
+- AI & Machine Learning: Python for data, ML algorithms, data analysis and visualization, building and evaluating ML models.
+- LLM Engineering: How LLMs work, RAG, agents and tools, LangChain, Ollama, building practical LLM applications.
+- Python Full Stack: Python, Django, REST APIs, database design, building and deploying full-stack web apps.
+- MERN Stack: MongoDB, Express, React, Node.js, authentication, APIs, database design, full-stack deployment.
+- Flutter Development: Dart programming, widgets, UI, navigation, API integration, cross-platform mobile apps.
+
+## Optional
+
+- [Privacy Policy](https://edurevel.com/privacy): Privacy statement for EduRevel and MindRevel Innovations Pvt. Ltd.
+- [Terms of Service](https://edurevel.com/terms): Terms governing use of the EduRevel informational website.
+- [XML Sitemap](https://edurevel.com/sitemap.xml): Machine-readable index of all public EduRevel URLs.
+

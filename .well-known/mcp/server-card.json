@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "com.edurevel/mcp",
+    "title": "EduRevel",
+    "version": "1.0.0"
+  },
+  "description": "EduRevel programme catalog, course domains, and admissions enquiry routing (associated with MindRevel Innovations Pvt. Ltd.).",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://edurevel.com/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  }
+}
+

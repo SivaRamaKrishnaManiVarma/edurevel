@@ -36,13 +36,23 @@
   ErrorDocument 404 /404.html
 </Else>
 
-# Production Security Headers
+# Production Security Headers & Agent Discovery Headers
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set X-Frame-Options "SAMEORIGIN"
   Header always set X-XSS-Protection "1; mode=block"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
+  <FilesMatch "^(robots\.txt|llms\.txt|sitemap\.xml|server-card\.json)$">
+    Header set Access-Control-Allow-Origin "*"
+  </FilesMatch>
+  <Files "llms.txt">
+    Header set Content-Type "text/plain; charset=utf-8"
+  </Files>
+  <Files "server-card.json">
+    Header set Content-Type "application/json; charset=utf-8"
+  </Files>
 </IfModule>
 
 # Production Browser Caching & Performance
@@ -50,8 +60,9 @@
   ExpiresActive On
   ExpiresDefault "access plus 1 month"
 
-  # HTML documents: brief cache to allow fast content deployment
+  # HTML documents & agent discovery files: brief cache to allow fast content deployment
   ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType text/plain "access plus 1 hour"
 
   # Stylesheets & Scripts: 1 year (cache-busted with query param ?v=...)
   ExpiresByType text/css "access plus 1 year"
