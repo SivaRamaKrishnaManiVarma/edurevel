@@ -22,44 +22,40 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
+    "@type": "Organization",
+    "@id": "https://edurevel.com/#organization",
+    "name": "EduRevel",
+    "url": "https://edurevel.com/",
+    "logo": "https://edurevel.com/assets/edurevel-logo-light-bg.png",
+    "slogan": "Innovate. Educate. Elevate.",
+    "description": "EduRevel is an initiative associated with MindRevel Innovations Pvt. Ltd. offering a 5-month full-time offline AI Full-Stack Engineering Internship, 4-month evening and online tracks for college students, and institutional training.",
+    "parentOrganization": {
+      "@type": "Organization",
+      "name": "MindRevel Innovations Pvt. Ltd."
+    },
+    "telephone": "+91-77309-12808",
+    "contactPoint": [
       {
-        "@type": ["Organization", "EducationalOrganization"],
-        "@id": "https://edurevel.com/#organization",
-        "name": "EduRevel",
-        "url": "https://edurevel.com/",
-        "logo": "https://edurevel.com/assets/edurevel-logo-light-bg.png",
-        "slogan": "Innovate. Educate. Elevate.",
-        "description": "EduRevel is an initiative associated with MindRevel Innovations Pvt. Ltd. offering a 5-month full-time offline AI Full-Stack Engineering Internship, 4-month evening and online tracks for college students, and institutional training.",
-        "parentOrganization": {
-          "@type": "Organization",
-          "name": "MindRevel Innovations Pvt. Ltd."
-        },
+        "@type": "ContactPoint",
         "telephone": "+91-77309-12808",
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "telephone": "+91-77309-12808",
-            "contactType": "admissions",
-            "url": "https://edurevel.com/contact",
-            "availableLanguage": ["English"]
-          }
-        ],
-        "sameAs": [
-          "https://wa.me/917730912808"
-        ]
-      },
-      {
-        "@type": "AboutPage",
-        "@id": "https://edurevel.com/about#webpage",
-        "url": "https://edurevel.com/about",
-        "name": "About EduRevel",
-        "description": "Overview of EduRevel, its simulated software-team training model, open-access principle, and association with MindRevel Innovations Pvt. Ltd.",
-        "about": {
-          "@id": "https://edurevel.com/#organization"
-        }
+        "contactType": "admissions",
+        "url": "https://edurevel.com/contact",
+        "availableLanguage": ["English"]
       }
+    ],
+    "sameAs": [
+      "https://wa.me/917730912808"
     ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": "https://edurevel.com/about#webpage",
+    "url": "https://edurevel.com/about",
+    "name": "About EduRevel",
+    "description": "Overview of EduRevel, its simulated software-team training model, open-access principle, and association with MindRevel Innovations Pvt. Ltd."
   }
   </script>
 </head>

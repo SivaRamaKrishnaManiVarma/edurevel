@@ -22,38 +22,34 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@graph": [
+    "@type": "Organization",
+    "@id": "https://edurevel.com/#organization",
+    "name": "EduRevel",
+    "url": "https://edurevel.com/",
+    "logo": "https://edurevel.com/assets/edurevel-logo-light-bg.png",
+    "telephone": "+91-77309-12808",
+    "contactPoint": [
       {
-        "@type": ["Organization", "EducationalOrganization"],
-        "@id": "https://edurevel.com/#organization",
-        "name": "EduRevel",
-        "url": "https://edurevel.com/",
-        "logo": "https://edurevel.com/assets/edurevel-logo-light-bg.png",
+        "@type": "ContactPoint",
         "telephone": "+91-77309-12808",
-        "contactPoint": [
-          {
-            "@type": "ContactPoint",
-            "telephone": "+91-77309-12808",
-            "contactType": "admissions",
-            "url": "https://edurevel.com/contact",
-            "availableLanguage": ["English"]
-          }
-        ],
-        "sameAs": [
-          "https://wa.me/917730912808"
-        ]
-      },
-      {
-        "@type": "ContactPage",
-        "@id": "https://edurevel.com/contact#webpage",
+        "contactType": "admissions",
         "url": "https://edurevel.com/contact",
-        "name": "Contact & Programme Enquiry - EduRevel",
-        "description": "Enquire directly with EduRevel for the 5-month AI Full-Stack Engineering Internship, 4-month evening/online option, or college institutional collaboration.",
-        "mainEntity": {
-          "@id": "https://edurevel.com/#organization"
-        }
+        "availableLanguage": ["English"]
       }
+    ],
+    "sameAs": [
+      "https://wa.me/917730912808"
     ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "@id": "https://edurevel.com/contact#webpage",
+    "url": "https://edurevel.com/contact",
+    "name": "Contact & Programme Enquiry - EduRevel",
+    "description": "Enquire directly with EduRevel for the 5-month AI Full-Stack Engineering Internship, 4-month evening/online option, or college institutional collaboration."
   }
   </script>
 </head>
